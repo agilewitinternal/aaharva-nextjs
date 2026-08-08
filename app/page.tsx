@@ -1,0 +1,3 @@
+import Restaurant from "@/components/Restaurant";
+const jsonLd={"@context":"https://schema.org","@type":"Restaurant",name:"Aaharva Authentic Indian Kitchen",servesCuisine:"Indian",telephone:"+1-972-269-6558",email:"reachus@ravbs.com",address:{"@type":"PostalAddress",streetAddress:"2108 Dallas Pkwy Suite 228",addressLocality:"Plano",addressRegion:"TX",postalCode:"75093",addressCountry:"US"},priceRange:"$$",url:process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000"};
+export default function Page(){return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(jsonLd)}}/><Restaurant/></>}

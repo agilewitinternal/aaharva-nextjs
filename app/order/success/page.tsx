@@ -1,0 +1,3 @@
+import Link from "next/link";
+export default function Success(){return <main className="grid min-h-screen place-items-center bg-cream p-6 text-center"><div className="max-w-lg"><div className="mx-auto grid h-20 w-20 place-items-center rounded-full bg-leaf text-white"><CheckIcon/></div><h1 className="mt-7 font-serif text-5xl font-bold">Thank you!</h1><p className="mt-4 leading-7 text-black/60">Your Clover checkout is complete. The restaurant will confirm pickup details shortly.</p><Link href="/" className="mt-8 inline-block rounded-full bg-saffron px-7 py-3 font-bold text-white">Back to Aaharva</Link></div></main>}
+function CheckIcon(){return <span className="text-4xl">✓</span>}
